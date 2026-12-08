@@ -72,7 +72,7 @@
 
 - **Лови Ритм:** [loviritm.github.io](https://loviritm.github.io/)
 - **Репозиторий «Лови Ритм»:** [LoviRitm/loviritm.github.io](https://github.com/LoviRitm/loviritm.github.io)
-- **Автобой:** [denklin18-star.github.io/autobattle](https://avtoboi.github.io/)
-- **Репозиторий «Автобой»:** [denklin18-star/autobattle](https://github.com/avtoboi/avtoboi.github.io)
+- **Автобой:** [avtoboi.github.io](https://avtoboi.github.io/)
+- **Репозиторий «Автобой»:** [avtoboi/avtoboi.github.io](https://github.com/avtoboi/avtoboi.github.io)
 - **Организация «Лови Ритм»:** [github.com/LoviRitm](https://github.com/LoviRitm)
 - **Организация «Автобой»:** [github.com/avtoboi](https://github.com/avtoboi)
