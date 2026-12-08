@@ -16,17 +16,17 @@
 
 <br>
 
-<a href="https://denklin18-star.github.io/autobattle/">
+<a href="https://avtoboi.github.io/">
   <img src="./assets/autobattle.jpg" alt="Автобой - битва машин" width="900">
 </a>
 
-### [Автобой](https://denklin18-star.github.io/autobattle/)
+### [Автобой](https://avtoboi.github.io/)
 
 **3D-аркада про вооружённые машины.**
 
 Можно сыграть вдвоём с другом на одном компьютере: экран делится пополам. Есть и одиночный режим с ботами - от 0 до 8 штук.
 
-[🎮 Играть](https://denklin18-star.github.io/autobattle/) · [Репозиторий](https://github.com/denklin18-star/autobattle)
+[🎮 Играть](https://avtoboi.github.io/) · [Репозиторий](https://github.com/avtoboi/avtoboi.github.io)
 
 </div>
 
@@ -72,6 +72,7 @@
 
 - **Лови Ритм:** [loviritm.github.io](https://loviritm.github.io/)
 - **Репозиторий «Лови Ритм»:** [LoviRitm/loviritm.github.io](https://github.com/LoviRitm/loviritm.github.io)
-- **Автобой:** [denklin18-star.github.io/autobattle](https://denklin18-star.github.io/autobattle/)
-- **Репозиторий «Автобой»:** [denklin18-star/autobattle](https://github.com/denklin18-star/autobattle)
-- **Организация:** [github.com/LoviRitm](https://github.com/LoviRitm)
+- **Автобой:** [denklin18-star.github.io/autobattle](https://avtoboi.github.io/)
+- **Репозиторий «Автобой»:** [denklin18-star/autobattle](https://github.com/avtoboi/avtoboi.github.io)
+- **Организация «Лови Ритм»:** [github.com/LoviRitm](https://github.com/LoviRitm)
+- **Организация «Автобой»:** [github.com/avtoboi](https://github.com/avtoboi)
